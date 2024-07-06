@@ -14,3 +14,4 @@
 
 ### Beschreibung zum UML-Diagramm
 
+### GUI-Entwurf
