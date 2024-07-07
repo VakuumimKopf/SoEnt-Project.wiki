@@ -38,3 +38,8 @@
     * In dem Objekt DiaBuilder wird die Methode GenerateDiagram ausgerufen, wobei ein neues AppearenceWindow erstellt oder das bestehende aktualisiert wird.  
 * AppearenceWindow:
   * Durch die DiaBuilder Instanz wird hier ein Diagramm generiert.
+
+## Verwendete Frameworks und Librarys
+
+* Zur Erstellung und Verwaltung des GUI nutzen wir WPF
+* Zur Erstellung der Diagramme nutzen wir die LiveCharts2 Library für WPF   
