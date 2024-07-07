@@ -16,13 +16,25 @@
 ### GUI-Entwurf
 ![IMG_0042](https://github.com/VakuumimKopf/SoEnt-Project/assets/151374312/5ff28f6a-573a-4a46-96f0-941a44a4b663)
 
-### Beschreibung zum UML-Diagramm
+### Verknüpfung UML-Diagramm und GUI-Entwurf 
 
 * Programmstart: 
-  * 
+  * Während des Programmstartes wird eine Instanz der File Klasse, der DManager Klasse, der Builder Klasse, sowie der DHolder Klasse erstellt.
+  * Das StartWindow wird als Standart-Window festgelegt und somit als erstes dargestellt.  
 * StartWindow:
-  *
+  * Die File.filepath Property wird an das Textfeld Dateipfad mittels eines DataBindings geknüpft. 
+  * Beim Drücken des Erstellen Knopfes: 
+    * Der Wert der ComboBox DiagrammTyp wird ausgelesen und dazu eine entsprechende Instanz über das Config Interface erstellt.
+    * Die Methode CallBuilder wird in dem File Objekt ausgelöst. Dabei übergibt er seine Property File.filetype an die Builder Instanz, welche daraufhin, eine zum Dateityp passende, Reader Instanz aus dem Reader Interface erstellt und DManager übergibt.
+    * Anschließend ließt die DManager Instanz mit dem übergebenen Reader die Datei aus und erzeugt DSet Instanzen in einer Liste.
+    * Diese DSet Liste wird dann an den DHolder übergeben und von diesem gespeichert. 
 * DataWindow:
-  *
+  * Das ListView Element, welches die erkannten Datenfelder darstellen soll, fragt bei der Erstellung Daten bei DManager an. DManager stellt diese dann über eine Datenanfrage bei DHolder zur Verfügung. 
+  * Das Anpassungsfeld wird von der Config Instanz generiert und ist Diagramm spezifisch. Die darin dargestellten Einstellungsmöglichkeiten werden durch DataBindings an entsprechende Propertys im Config Objekt gebunden.
+  * Drücken des Darstellen Knopfes:
+    * Der Builder erstellt eine DiaBuilder Instanz, wenn nicht schon eine besteht. 
+    * In der Config Instanz wird die CallBuilder Methode aufgerufen und die benötigten Daten an den Builder übergeben. Der Builder erzeugt mit diesen Daten eine passende Writer Instanz, welche an DiaBuilder übergeben wird. 
+    * DiaBuilder liest die Writer Instanz ein und stellt eine Datenanfrage an DManager für die benötigten Daten, welcher diese über eine Datenanfrage an DHolder bereitstellt.
+    * In dem Objekt DiaBuilder wird die Methode GenerateDiagram ausgerufen, wobei ein neues AppearenceWindow erstellt oder das bestehende aktualisiert wird.  
 * AppearenceWindow:
-  *
+  * Durch die DiaBuilder Instanz wird hier ein Diagramm generiert.
