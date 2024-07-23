@@ -58,3 +58,11 @@
       * x-Achse
       * y-Achse
       * Diagrammart 
+
+* Wenn alle Einstellungen den Nutzer wünschen entsprechen auf "Darstellen" klicken
+
+### Diagramm
+
+* Es öffnet sich ein Fenster indem das Diagramm erscheint
+* Dieses kann dann herruntergeladen werden 
+* oder nach dem schließen erneut im Einstellungsfenster bearbeitet werden
