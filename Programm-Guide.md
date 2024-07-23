@@ -26,6 +26,12 @@
 
 ### Erste Schritte
 
-* Im StartWindow wird durch klicken auf "AddFile" eine .csv Datei hinzufügen.
-  * 
+* Im StartWindow wird durch klicken auf "AddFile" eine .csv Datei hinzufügen
+  * Der Dateipfad wird direkt im Fenster angezeigt
+* Man **muss** zwischen eines der drei Diagrammarten wählen
+  * Kreisdiagramm
+  * Säulendiagramm 
+  * Liniendiagramm
+
+![SoEntStartWindow](https://github.com/user-attachments/assets/cf49d9d1-5581-497f-a415-bd766aea3e14)
 
