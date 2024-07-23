@@ -24,7 +24,7 @@
 
 <img width="500" alt="SoEntGuide" src="https://github.com/user-attachments/assets/6dac4b06-26ab-4ab0-a8c5-35aaf9b39e44">
 
-### Erste Schritte
+### Erster Schritt
 
 * Im StartWindow wird durch klicken auf "AddFile" eine .csv Datei hinzufügen
   * Der Dateipfad wird direkt im Fenster angezeigt
@@ -35,3 +35,9 @@
 
 ![SoEntStartWindow](https://github.com/user-attachments/assets/cf49d9d1-5581-497f-a415-bd766aea3e14)
 
+* Nachdem alles stimmt klickt man auf "Erstellen", damit gelangt man zum nächsten Fenster
+
+### Erweiterte Einstellungen
+
+* Auf der linken Seite sieht man alle Spalteneinträge die zur "Kategorie" Spalte gehören
+   * durch klicken auf den "Hide" Botton des jeweiligen Spalteneinträge wird dieser beim erstellen des Diagramms ausgeblendet
