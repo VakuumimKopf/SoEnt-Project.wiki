@@ -4,15 +4,15 @@
 
 * Die .csv Datei muss folgendes Format vorweisen: 
   * Der Grundaufbau der Datei ist wie eine **Matrix**, wobei alle Werte mit ';' getrennt werden  
-  * Die erste Zeile ist der Tabellenkopf 
+  * Die **erste Zeile** ist der Tabellenkopf 
     * kann aus Zahlen oder auch Strings bestehen
     * der Tabellenkopf muss mindestens 3 Werte beinhalten
   * Der Inhalt der Spalten ist abhängig vom Tabellenkopf
     * Jeder Wert im Tabellenkopf hat eine Spalte
-    * mindestens eine Spalte wird als "**Kategorie**" benötigt (muss nicht zwingend Kategorie heißen)
+    * **mindestens eine** Spalte wird als "**Kategorie**" benötigt (muss nicht zwingend Kategorie heißen)
       * Sie kann aus Zahlen oder auch Strings bestehen
-    * mindestens zwei andere Spalten werden als x-Achse und y-Achse benötigt
-      * diese Spalten nehmen nur Zahlenwerte andernfalls kommt ein Fehler   
+    * **mindestens zwei** andere Spalten werden als **x-Achse** und **y-Achse** benötigt
+      * diese Spalten nehmen **nur** Zahlenwerte andernfalls kommt ein Fehler   
 
 ## Starten der Anwendung
 
