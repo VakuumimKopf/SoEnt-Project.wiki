@@ -41,3 +41,20 @@
 
 * Auf der linken Seite sieht man alle Spalteneinträge die zur "Kategorie" Spalte gehören
    * durch klicken auf den "Hide" Botton des jeweiligen Spalteneinträge wird dieser beim erstellen des Diagramms ausgeblendet
+* Die rechte Seite bietet die "Aussehenseinstellungen"
+  * je nach dem vorab ausgewählten Diagrammart gibt es unterschiedliche Einstellungen
+    * Kreisdiagramm
+      * Kategorie
+      * Value
+      * Anzeigeart
+      * Diagrammart 
+    * Säulendiagramm
+      * Kategorie
+      * x-Achse
+      * y-Achse
+      * Diagrammart 
+    * Liniendiagramm
+      * Kategorie
+      * x-Achse
+      * y-Achse
+      * Diagrammart 
