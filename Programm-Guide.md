@@ -95,8 +95,8 @@
 
     > y-Achse
 
-|Beispiel für Kreisdiagramm mit "Nicht Gruppieren" | Beispiel für Säulen-/ Liniendiagramm mit eigener "Kategorie" |
-| ------------------------------------------------ | ------------------------------------------------------------ |
+|Beispiel für Kreisdiagramm mit "Nicht Gruppieren" | Beispiel für Säulen-/ Liniendiagramm mit eigener "Kategorie"      |
+| ------------------------------------------------ | ----------------------------------------------------------------- |
 | <img src="https://github.com/user-attachments/assets/ebac7677-35f8-4618-9a54-83d8ac5d974f" height="400" /> | <img src="https://github.com/user-attachments/assets/8ed60772-b211-4c3d-843c-b4b064ace36e" height="400"/> |
 
 > Wenn alle Einstellungen den Nutzer wünschen entsprechen auf "Darstellen" klicken
