@@ -10,11 +10,11 @@
   * Der Inhalt der Spalten ist abhängig vom Tabellenkopf
     * Jeder Wert im Tabellenkopf hat eine Spalte
     * **eine** Spalte wird als "**Kategorie**" benötigt (muss nicht zwingend Kategorie heißen)
-      * nach dieser Spalte wird dann später gruppiert
-      * Sie kann aus Zahlen oder auch Strings bestehen
+      >  nach dieser Spalte wird dann später gruppiert
+      > Sie kann aus Zahlen oder auch Strings bestehen
     * **mindestens zwei** andere Spalten werden als **x-Achse** und **y-Achse** benötigt
-      * diese Spalten nehmen **nur** Zahlenwerte andernfalls kommt ein Fehler
-      * eine Ausnahme bildet das Kreisdiagramm welches nur eine Datenspalte benötigt   
+      > diese Spalten nehmen **nur** Zahlenwerte andernfalls kommt ein Fehler
+      > eine Ausnahme bildet das Kreisdiagramm welches nur eine Datenspalte benötigt   
 
 ### Beispiel eine .csv Datei die alle Anforderungen erfüllt
 
