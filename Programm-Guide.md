@@ -14,8 +14,10 @@
   * Der Inhalt der Spalten ist abhängig vom Tabellenkopf
     * Jeder Wert im Tabellenkopf hat eine Spalte
     * **eine** Spalte wird als "**Kategorie**" benötigt (muss nicht zwingend Kategorie heißen)
-      >  Nach dieser Spalte wird dann später gruppiert.
+      > Nach dieser Spalte wird dann später gruppiert.
       > Sie kann aus Zahlen oder auch Strings bestehen
+
+      > **Extrem Wichtig**!!!: Kein Eintrag im Tabellenkopf darf "Nicht Gruppieren" heißen.
     * **mindestens zwei** andere Spalten werden als **x-Achse** und **y-Achse** benötigt
       > Diese Spalten nehmen **nur** Zahlenwerte andernfalls kommt ein Fehler.
       > Eine Ausnahme bildet das Kreisdiagramm, welches nur eine Datenspalte benötigt.   
@@ -73,9 +75,6 @@
 > Wenn alles Anpassungen vorgenommen wurden und alle Vorraussetzungen stimmen - Auf "Bestätigen" Klicken
 
 ***
-
-
-
 
 ### Erweiterte Einstellungen
 
