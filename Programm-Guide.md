@@ -42,7 +42,11 @@
 ### Vorauswahl treffen
 
 * im neuen Fenster wird dann eine Vorauswahl getroffen
-* > fef
+  * bei der ersten Auswahl legt man die "Kategorie" fest, nach welcher gruppiert wird
+> d
+
+***
+
 
 
 
