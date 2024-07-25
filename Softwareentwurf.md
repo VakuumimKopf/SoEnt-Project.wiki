@@ -43,3 +43,5 @@
 
 * Zur Erstellung und Verwaltung des GUI nutzen wir WPF
 * Zur Erstellung der Diagramme nutzen wir die LiveCharts2 Library für WPF   
+
+
