@@ -79,8 +79,9 @@
 
 ### Erweiterte Einstellungen
 
-* Auf der linken Seite sieht man alle Spalteneinträge die zur "Kategorie" Spalte gehören
-   * durch klicken auf den "Hide" Botton des jeweiligen Spalteneinträge wird dieser beim erstellen des Diagramms ausgeblendet
+* Auf der linken Seite sieht man alle Datenset's, die zur "Kategorie" Spalte gehören
+  > durch klicken auf den "Hide", werden diese beim Erstellen des Diagramms nicht mit gewertet.
+  > Wenn "Nicht Gruppieren"
 * Die rechte Seite bietet die "Aussehenseinstellungen"
   * je nach dem vorab ausgewählten Diagrammart gibt es unterschiedliche Einstellungen
     * Kreisdiagramm
