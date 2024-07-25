@@ -1,4 +1,4 @@
-# Guide zur Benutzung von 
+# Guide zur Benutzung von **Simple Diagramm**
 > Programm zum erstellen von Diagrammen aus .csv-Dateien
 
 ***
@@ -111,4 +111,4 @@
 
 ***
 
-> Das war der komplette Guide zur Benutzung von 
+> Das war der komplette Guide zur Benutzung von **Simple Diagramm**
