@@ -65,10 +65,9 @@
     > Bei Auswahl dieser Kategorie, wird nur ein Datenset erstellt, welches alle Daten enthält.
   * die 3 weiter unten stehenden Spalten dienen zur Auswahl der Datenspalten
     > Es müssen mindestens 2 Datenspalten ausgewählt werden für Säulendiagramme und Liniendiagramme und mindestens 1 Datenspalte für Kreisdiagramme.
-    > Diese dienen später der Festlegung der x- bzw. y-Achse.
-    > Ausnahme - beim Kreisdiagramm wird nur eine Datenspalte benötigt. 
+    > Diese dienen später der Festlegung der x- bzw. y-Achse. 
     
-    > **Extrem Wichtig!!!**: Datenspalten dürfen **nur** Zahlen enthalten
+    > **Extrem Wichtig!!!**: Datenspalten dürfen **nur** Zahlen enthalten sonst führt dies später zum Programmabsturz.
 
 |                        |                        |
 | ---------------------- | ---------------------- |
