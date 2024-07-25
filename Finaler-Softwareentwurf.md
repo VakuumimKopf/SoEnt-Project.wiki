@@ -5,12 +5,13 @@
   * Das Hinzufügen von weiteren Datensets im Datenwindow
   * Weitere Aussehenseinstellungen, wie die Anzeigeart (absolut oder relative Werte)
 
-> Trotz dessen kamen andere Ideen hinzu welche das Programm vereinfachten und übersichtlicher machten.
+> Trotz dessen kamen andere Ideen hinzu, welche das Programm verbesserten und übersichtlicher machten.
 
-> Darunter fällt das Fenster für die Vorauswahl. 
-> Wo der User selektiv auswählen kann, was er wirklich benötigt. 
-> Das ermöglicht es eine bessere Übersicht zu behalten.
-> Damit es auch möglich wäre die Anwendung zu nutzen ohne den Guide zu kennen (mit der Vorrausetzung das die csv.-Datei das richtige Format hat).
+> Darunter fällt:
+  * das Fenster für die Vorauswahl. 
+    > Wo der User selektiv auswählen kann, was er wirklich benötigt. 
+    > Das ermöglicht es eine bessere Übersicht zu behalten.
+    > Damit es auch möglich wäre die Anwendung zu nutzen ohne den Guide zu kennen (mit der Vorrausetzung das die csv.-Datei das richtige Format hat).
 
 
 
