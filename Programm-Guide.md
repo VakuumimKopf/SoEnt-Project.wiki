@@ -107,6 +107,6 @@
 > Es kann maximal ein Fenster mit der Diagrammdarstellung aufgerufen werden.
 > Nach dem Schließen des Fenstern ist es erneut möglich Änderungen im Einstellungsfenster vor zu nehmen.
 
-<img src="https://github.com/user-attachments/assets/6bb84e36-7ddc-4df6-8ac5-3d7ab28a9cde" wight="300"/>
+<img src="https://github.com/user-attachments/assets/6bb84e36-7ddc-4df6-8ac5-3d7ab28a9cde" height="300"/>
 
 ***
