@@ -70,8 +70,7 @@
 | ---------------------- | ---------------------- |
 | <img src="https://github.com/user-attachments/assets/cb0a19e7-8b5b-47cb-875d-258794f432b1" width="300" /> | <img src="https://github.com/user-attachments/assets/3c3a4d4d-9fda-4665-bcd8-013b87b946e3" width="300"/> |
 
-<dwd
-
+> Wenn alles Anpassungen vorgenommen wurden und alle Vorraussetzungen stimmen - Auf "Bestätigen" Klicken
 
 ***
 
