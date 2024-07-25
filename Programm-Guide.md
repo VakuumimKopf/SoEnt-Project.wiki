@@ -44,7 +44,8 @@
   * Säulendiagramm 
   * Liniendiagramm
 
-![SoEntStartWindow](https://github.com/user-attachments/assets/cf49d9d1-5581-497f-a415-bd766aea3e14 =250x)
+<img src="https://github.com/user-attachments/assets/cf49d9d1-5581-497f-a415-bd766aea3e14" width="200" />
+![SoEntStartWindow](https://github.com/user-attachments/assets/cf49d9d1-5581-497f-a415-bd766aea3e14)
 
 > Nachdem alles stimmt klickt man auf "Erstellen", damit gelangt man zum nächsten Fenster.
 
