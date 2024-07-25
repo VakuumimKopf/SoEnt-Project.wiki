@@ -1,5 +1,8 @@
 # Guide zur Benutzung von ..
 
+***
+
+
 ## .csv Datei Format
 
 * Die .csv Datei muss folgendes Format vorweisen: 
@@ -16,15 +19,21 @@
       > Diese Spalten nehmen **nur** Zahlenwerte andernfalls kommt ein Fehler.
       > Eine Ausnahme bildet das Kreisdiagramm, welches nur eine Datenspalte benötigt.   
 
+***
+
 ### Beispiel eine .csv Datei die alle Anforderungen erfüllt
 
 ![Screenshot 2024-07-23 145811](https://github.com/user-attachments/assets/163088cb-e177-406c-9bb6-5380d51728bf)
+
+***
 
 ## Starten der Anwendung
 
 * Beim Start der Anwendung gelangt man zu erst zum StartWindow
 
 <img width="500" alt="SoEntGuide" src="https://github.com/user-attachments/assets/6dac4b06-26ab-4ab0-a8c5-35aaf9b39e44">
+
+***
 
 ### Erster Schritt
 
@@ -38,6 +47,8 @@
 ![SoEntStartWindow](https://github.com/user-attachments/assets/cf49d9d1-5581-497f-a415-bd766aea3e14)
 
 * Nachdem alles stimmt klickt man auf "Erstellen", damit gelangt man zum nächsten Fenster
+
+***
 
 ### Vorauswahl treffen
 
