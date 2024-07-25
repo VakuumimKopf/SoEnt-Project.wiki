@@ -4,6 +4,8 @@
 > Ein paar Beipiele dazu wären:
   * Das Hinzufügen von weiteren Datensets im Datenwindow
   * Weitere Aussehenseinstellungen, wie die Anzeigeart (absolut oder relative Werte)
+  * Die Speicherfunktion für die erstellten Diagramme
+> Auch wenn diese Funktionen nicht im jetzigem Programm vorhanden sind, wäre es bei einer neuen Version des Programm möglich diese noch hinzuzufügen. 
 
 > Trotz dessen kamen andere Ideen hinzu, welche das Programm verbesserten und übersichtlicher machten.
 > Darunter fällt:
@@ -11,7 +13,8 @@
     > Wo der User selektiv auswählen kann, was er wirklich benötigt. 
     > Das ermöglicht es eine bessere Übersicht zu behalten.
     > Damit es auch möglich wäre die Anwendung zu nutzen ohne den Guide zu kennen (mit der Vorrausetzung das die csv.-Datei das richtige Format hat).
-
+  * die Resetfunktion
+    > Womit der User die Einstellungen im Datenwindow einfach zurücksetzen kann (gilt nur für die Ausseheneinstellungen).
 > Schlussendlich durch viele Überlegungen, Absprachen und harter Arbeit gelangten wir zum finalen Ergebnis mit folgendem UML-Diagramm:
 
 # Finales UML Diagramm 
