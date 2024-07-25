@@ -31,7 +31,7 @@
 
 * Beim Start der Anwendung gelangt man zu erst zum StartWindow
 
-<img width="500" alt="SoEntGuide" src="https://github.com/user-attachments/assets/6dac4b06-26ab-4ab0-a8c5-35aaf9b39e44">
+<img width="400" alt="SoEntGuide" src="https://github.com/user-attachments/assets/6dac4b06-26ab-4ab0-a8c5-35aaf9b39e44">
 
 ***
 
@@ -44,8 +44,7 @@
   * Säulendiagramm 
   * Liniendiagramm
 
-<img src="https://github.com/user-attachments/assets/cf49d9d1-5581-497f-a415-bd766aea3e14" width="200" />
-![SoEntStartWindow](https://github.com/user-attachments/assets/cf49d9d1-5581-497f-a415-bd766aea3e14)
+<img src="https://github.com/user-attachments/assets/cf49d9d1-5581-497f-a415-bd766aea3e14" width="400" />
 
 > Nachdem alles stimmt klickt man auf "Erstellen", damit gelangt man zum nächsten Fenster.
 
