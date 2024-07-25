@@ -84,7 +84,6 @@
   > durch klicken auf den "Hide", werden diese beim Erstellen des Diagramms nicht mit gewertet.
   > Wenn "Nicht Gruppieren" vorab ausgewählt wurde, ist in jedem Fall nur ein Datenset vorhanden.
 * Die rechte Seite bietet die erweiterten Einstellungen
-  > Jede Diagrammart besitzt seine Einstellungen.
   * Kreisdiagramm
     > abgebildete Wert 
   * Säulendiagramm
@@ -96,7 +95,7 @@
 
     > y-Achse
 
-* Wenn alle Einstellungen den Nutzer wünschen entsprechen auf "Darstellen" klicken
+> Wenn alle Einstellungen den Nutzer wünschen entsprechen auf "Darstellen" klicken
 
 ### Diagramm
 
