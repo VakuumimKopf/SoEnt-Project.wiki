@@ -54,9 +54,9 @@
 
 * im neuen Fenster wird dann eine Vorauswahl getroffen
   * bei der ersten Auswahl legt man die "Kategorie" fest, nach welcher gruppiert wird
-  > Aufgrund dieser Auswahl werden dann die verschiedenen Datenset's erstellt.
-  > Es gibt auch eine automatisch erzeugte Auswahlmöglichkeit - "Nicht Gruppieren". 
-  > Bei Auswahl dieser Kategorie, wird nur ein Datenset erstellt, welches alle Daten enthält.
+    > Aufgrund dieser Auswahl werden dann die verschiedenen Datenset's erstellt.
+    > Es gibt auch eine automatisch erzeugte Auswahlmöglichkeit - "Nicht Gruppieren". 
+    > Bei Auswahl dieser Kategorie, wird nur ein Datenset erstellt, welches alle Daten enthält.
 
 ***
 
