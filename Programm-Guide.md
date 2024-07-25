@@ -21,7 +21,7 @@
 
 ***
 
-### Beispiel eine .csv Datei die alle Anforderungen erfüllt
+### Beispiel einer .csv Datei die alle Anforderungen erfüllt
 
 ![Screenshot 2024-07-23 145811](https://github.com/user-attachments/assets/163088cb-e177-406c-9bb6-5380d51728bf)
 
@@ -38,7 +38,7 @@
 ### Erster Schritt
 
 * Im StartWindow wird durch klicken auf "AddFile" eine .csv Datei hinzufügen
-  > Der Dateipfad wird direkt im Fenster angezeigt
+  > Der Dateipfad wird direkt im Fenster angezeigt.
 * Man **muss** zwischen eines der drei Diagrammarten wählen
   * Kreisdiagramm
   * Säulendiagramm 
@@ -46,7 +46,7 @@
 
 ![SoEntStartWindow](https://github.com/user-attachments/assets/cf49d9d1-5581-497f-a415-bd766aea3e14)
 
-> Nachdem alles stimmt klickt man auf "Erstellen", damit gelangt man zum nächsten Fenster
+> Nachdem alles stimmt klickt man auf "Erstellen", damit gelangt man zum nächsten Fenster.
 
 ***
 
@@ -54,7 +54,9 @@
 
 * im neuen Fenster wird dann eine Vorauswahl getroffen
   * bei der ersten Auswahl legt man die "Kategorie" fest, nach welcher gruppiert wird
-> d
+  > Aufgrund dieser Auswahl werden dann die verschiedenen Datenset's erstellt.
+  > Es gibt auch eine automatisch erzeugte Auswahlmöglichkeit - "Nicht Gruppieren". 
+  > Bei Auswahl dieser Kategorie, wird nur ein Datenset erstellt, welches alle Daten enthält.
 
 ***
 
