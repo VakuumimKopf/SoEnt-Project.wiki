@@ -9,10 +9,12 @@
     * der Tabellenkopf muss mindestens 3 Werte beinhalten
   * Der Inhalt der Spalten ist abhängig vom Tabellenkopf
     * Jeder Wert im Tabellenkopf hat eine Spalte
-    * **mindestens eine** Spalte wird als "**Kategorie**" benötigt (muss nicht zwingend Kategorie heißen)
+    * **eine** Spalte wird als "**Kategorie**" benötigt (muss nicht zwingend Kategorie heißen)
+      * nach dieser Spalte wird dann später gruppiert
       * Sie kann aus Zahlen oder auch Strings bestehen
     * **mindestens zwei** andere Spalten werden als **x-Achse** und **y-Achse** benötigt
-      * diese Spalten nehmen **nur** Zahlenwerte andernfalls kommt ein Fehler   
+      * diese Spalten nehmen **nur** Zahlenwerte andernfalls kommt ein Fehler
+      * eine Ausnahme bildet das Kreisdiagramm welches nur eine Datenspalte benötigt   
 
 ### Beispiel eine .csv Datei die alle Anforderungen erfüllt
 
@@ -36,6 +38,13 @@
 ![SoEntStartWindow](https://github.com/user-attachments/assets/cf49d9d1-5581-497f-a415-bd766aea3e14)
 
 * Nachdem alles stimmt klickt man auf "Erstellen", damit gelangt man zum nächsten Fenster
+
+### Vorauswahl treffen
+
+* im neuen Fenster wird dann eine Vorauswahl getroffen
+* > fef
+
+
 
 ### Erweiterte Einstellungen
 
