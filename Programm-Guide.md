@@ -55,10 +55,15 @@
 
 * im neuen Fenster wird dann eine Vorauswahl getroffen
   * bei der ersten Auswahl legt man die "Kategorie" fest, nach welcher gruppiert wird
+    > Es muss eine Guppierungsspalte festgelegt werden.
     > Aufgrund dieser Auswahl werden dann die verschiedenen Datenset's erstellt.
     > Es gibt auch eine automatisch erzeugte Auswahlmöglichkeit - "Nicht Gruppieren". 
     > Bei Auswahl dieser Kategorie, wird nur ein Datenset erstellt, welches alle Daten enthält.
-  * 
+  * die 3 weiter unten stehenden Spalten dienen zur Auswahl der Datenspalten
+    > Es müssen mindestens 2 Datenspalten ausgewählt werden.
+    > Diese dienen später der Festlegung der x- bzw. y-Achse.
+    > Ausnahme - beim Kreisdiagramm wird nur eine Datenspalte benötigt. 
+    > **Extrem Wichtig!!!**: Datenspalten dürfen **nur** Zahlen enthalten
 
 ***
 
