@@ -22,7 +22,7 @@ Schlussendlich durch viele Überlegungen, Absprachen und harter Arbeit gelangten
 
 <img src="https://github.com/user-attachments/assets/591f38ce-5731-41ce-9c6c-3205b11e77bc"/>
 
-> Dises UML-Diagramm stellt alle Klassen so dar, wie sie im Programmcode vorhanden sind.
+> Dises UML-Diagramm stellt alle Klassen so dar, wie sie im Programmcode vorhanden sind. Dabei haben wir alle Interaktionen der Klassen mit dem Builder und alle Aufrufe der Klasse RelayCommands aus Gründen der Übersichtlichkeit weggelassen.
 
 ***
 
