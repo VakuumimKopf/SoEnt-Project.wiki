@@ -99,6 +99,8 @@
 | ------------------------------------------------ | ------------------------------------------------------------ |
 | <img src="https://github.com/user-attachments/assets/ebac7677-35f8-4618-9a54-83d8ac5d974f" height="400" /> | <img src="https://github.com/user-attachments/assets/8ed60772-b211-4c3d-843c-b4b064ace36e" height="400"/> |
 
+> Sollte es dazu kommen das die Einstellungen mal zurückgesetzt werden müssen, dann kann der User den "Diagrammeinstellungen zurücksetzen" Button benutzen.
+
 > Wenn alle Einstellungen den Nutzer wünschen entsprechen auf "Darstellen" klicken
 
 ### Diagramm
