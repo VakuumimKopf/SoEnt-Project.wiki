@@ -23,7 +23,8 @@
 
 ### Beispiel einer .csv Datei die alle Anforderungen erfüllt
 
-<img width="350" src="https://github.com/user-attachments/assets/163088cb-e177-406c-9bb6-5380d51728bf">
+<img width="400" src="https://github.com/user-attachments/assets/163088cb-e177-406c-9bb6-5380d51728bf">
+
 ***
 
 ## Starten der Anwendung
