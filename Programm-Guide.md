@@ -24,14 +24,14 @@
 ### Beispiel einer .csv Datei die alle Anforderungen erfüllt
 
 ![Screenshot 2024-07-23 145811](https://github.com/user-attachments/assets/163088cb-e177-406c-9bb6-5380d51728bf)
-
+<img width="300" src="https://github.com/user-attachments/assets/163088cb-e177-406c-9bb6-5380d51728bf">
 ***
 
 ## Starten der Anwendung
 
 * Beim Start der Anwendung gelangt man zu erst zum StartWindow
 
-<img width="400" alt="SoEntGuide" src="https://github.com/user-attachments/assets/6dac4b06-26ab-4ab0-a8c5-35aaf9b39e44">
+<img width="300" alt="SoEntGuide" src="https://github.com/user-attachments/assets/6dac4b06-26ab-4ab0-a8c5-35aaf9b39e44">
 
 ***
 
@@ -44,7 +44,7 @@
   * Säulendiagramm 
   * Liniendiagramm
 
-<img src="https://github.com/user-attachments/assets/cf49d9d1-5581-497f-a415-bd766aea3e14" width="400" />
+<img src="https://github.com/user-attachments/assets/cf49d9d1-5581-497f-a415-bd766aea3e14" width="300" />
 
 > Nachdem alles stimmt klickt man auf "Erstellen", damit gelangt man zum nächsten Fenster.
 
