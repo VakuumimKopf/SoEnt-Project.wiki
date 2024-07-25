@@ -57,6 +57,7 @@
     > Aufgrund dieser Auswahl werden dann die verschiedenen Datenset's erstellt.
     > Es gibt auch eine automatisch erzeugte Auswahlmöglichkeit - "Nicht Gruppieren". 
     > Bei Auswahl dieser Kategorie, wird nur ein Datenset erstellt, welches alle Daten enthält.
+* 
 
 ***
 
