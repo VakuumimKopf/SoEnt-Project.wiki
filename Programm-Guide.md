@@ -89,9 +89,11 @@
     > abgebildete Wert 
   * Säulendiagramm
     > x-Achse
+
     > y-Achse
   * Liniendiagramm
     > x-Achse
+
     > y-Achse
 
 * Wenn alle Einstellungen den Nutzer wünschen entsprechen auf "Darstellen" klicken
