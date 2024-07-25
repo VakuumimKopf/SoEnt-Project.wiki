@@ -63,7 +63,8 @@
     > Es müssen mindestens 2 Datenspalten ausgewählt werden.
     > Diese dienen später der Festlegung der x- bzw. y-Achse.
     > Ausnahme - beim Kreisdiagramm wird nur eine Datenspalte benötigt. 
-    > **Extrem Wichtig!!!**: Datenspalten dürfen **nur** Zahlen enthalten
+    
+> **Extrem Wichtig!!!**: Datenspalten dürfen **nur** Zahlen enthalten
 
 ***
 
