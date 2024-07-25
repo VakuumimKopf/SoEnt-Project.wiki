@@ -38,7 +38,7 @@
 ### Erster Schritt
 
 * Im StartWindow wird durch klicken auf "AddFile" eine .csv Datei hinzufügen
-  * Der Dateipfad wird direkt im Fenster angezeigt
+  > Der Dateipfad wird direkt im Fenster angezeigt
 * Man **muss** zwischen eines der drei Diagrammarten wählen
   * Kreisdiagramm
   * Säulendiagramm 
@@ -46,7 +46,7 @@
 
 ![SoEntStartWindow](https://github.com/user-attachments/assets/cf49d9d1-5581-497f-a415-bd766aea3e14)
 
-* Nachdem alles stimmt klickt man auf "Erstellen", damit gelangt man zum nächsten Fenster
+> Nachdem alles stimmt klickt man auf "Erstellen", damit gelangt man zum nächsten Fenster
 
 ***
 
