@@ -23,7 +23,7 @@
 
 ### Beispiel einer .csv Datei die alle Anforderungen erfüllt
 
-![Screenshot 2024-07-23 145811](https://github.com/user-attachments/assets/163088cb-e177-406c-9bb6-5380d51728bf)
+![Screenshot 2024-07-23 145811](https://github.com/user-attachments/assets/163088cb-e177-406c-9bb6-5380d51728bf) { width: 200px; }
 
 ***
 
