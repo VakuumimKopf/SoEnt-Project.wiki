@@ -1,4 +1,5 @@
-# Guide zur Benutzung von ..
+# Guide zur Benutzung von 
+> Programm zum erstellen von Diagrammen aus .csv-Dateien
 
 ***
 
