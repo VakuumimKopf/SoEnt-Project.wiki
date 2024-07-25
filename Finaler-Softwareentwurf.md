@@ -16,7 +16,12 @@ Trotz dessen kamen andere Ideen hinzu, welche das Programm verbesserten und übe
   * die Resetfunktion
     > Womit der User die Einstellungen im Datenwindow einfach zurücksetzen kann (gilt nur für die Ausseheneinstellungen).
 
+***
+
+
 Schlussendlich durch viele Überlegungen, Absprachen und harter Arbeit gelangten wir zum finalen Ergebnis mit folgendem UML-Diagramm:
+
+***
 
 # Finales UML Diagramm 
 
@@ -26,7 +31,7 @@ Schlussendlich durch viele Überlegungen, Absprachen und harter Arbeit gelangten
 
 ***
 
-## Herausforderungen
+
 
  
 
