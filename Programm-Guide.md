@@ -68,7 +68,7 @@
 
 | Cat pics               | Dog pics               |
 | ---------------------- | ---------------------- |
-| ![Screenshot 2024-07-25 103259](https://github.com/user-attachments/assets/cb0a19e7-8b5b-47cb-875d-258794f432b1) | ![Screenshot 2024-07-25 103143](https://github.com/user-attachments/assets/3c3a4d4d-9fda-4665-bcd8-013b87b946e3) |
+| <img src="https://github.com/user-attachments/assets/cb0a19e7-8b5b-47cb-875d-258794f432b1" /> | <img src="https://github.com/user-attachments/assets/3c3a4d4d-9fda-4665-bcd8-013b87b946e3"/> |
 
 
 
